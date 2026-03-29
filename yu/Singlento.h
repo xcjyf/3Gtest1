@@ -5,7 +5,7 @@
 //  Created by 王子鸣 on 2026/3/26.
 //
 
-/*#import <Foundation/Foundation.h>
+#import <Foundation/Foundation.h>
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -14,4 +14,4 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 NS_ASSUME_NONNULL_END
-*/
+

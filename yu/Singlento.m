@@ -4,8 +4,7 @@
 //
 //  Created by 王子鸣 on 2026/3/26.
 //
-
-/*#import "Singlento.h"
+#import "Singlento.h"
 
 @implementation Singlento
 +(instancetype) sharedInstance {
@@ -26,4 +25,3 @@
     return self;
 }
 @end
-*/

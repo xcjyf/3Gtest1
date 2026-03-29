@@ -19,26 +19,30 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface XiyouMobilePerson : Person<Demand>
 {
+    @protected
     int iOS;
     int web;
     NSString* android;
     NSString* server;
 }
 -(void) setIOS : (int) num;
-
--(id) iOS;
+-(int) iOS;
 
 -(void) setWeb : (int) num;
+-(int) web;
 
--(id) web;
+-(void) setAndroid : (NSString*) string;
+-(NSString*) Android;
 
--(void) calculate : (id) num;
+-(void) setServer : (NSString*) string;
+-(NSString*) server;
+
+-(void) calculate : (int) num1 num2: (int) num2;
 
 @end
-@interface Model : NSObject
-@property (nonatomic, assign) NSMutableArray* xiyouMobileArray;
-@end
+
 @interface XiyouMobilePerson  (XiyouMobilePersonCategory)
--(void) XiyouDictionary : (XiyouMobilePerson*) obj;
+-(NSDictionary*) XiyouDictionary;
 @end
+
 NS_ASSUME_NONNULL_END
